@@ -80,9 +80,9 @@ Les cas d’utilisation envisagés sont les suivants :
 
 L’ébauche de l’application met en oeuvre 3 couches :
 ```mermaid
-flowchart  TD
-    id3[Présentation]-->id2([Couche d'Accès aux données Entity Framework]);
-    id2-->id1[(Base de données SQL Server)];
+flowchart TD
+    id3[Présentation] --> id2([Couche d'Accès aux données Entity Framework]);
+    id2 --> id1[(Base de données SQL Server)];
 ```
 ## Les contraintes
 - La base de données est sous SQL Server,

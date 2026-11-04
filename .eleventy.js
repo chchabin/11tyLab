@@ -19,7 +19,6 @@ const yaml = require('js-yaml');
 const markdownIt = require('markdown-it')
 const markdownItAnchor = require('markdown-it-anchor')
 const pluginTOC = require('eleventy-plugin-toc')
-const mermaid = require('markdown-it-mermaid').default;
 //shortcodes
 const shortcodes = require('./_11ty/');
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
@@ -77,7 +76,16 @@ module.exports = function (eleventyConfig) {
 
     // Add anchor links to headings
     markdownLibrary.use(markdownItAnchor);
-    markdownLibrary.use(mermaid);
+    // Mermaid : rendu côté navigateur (mermaid v11 chargé dans base.njk).
+    // markdown-it-mermaid embarque mermaid v7 qui ne connaît pas "flowchart".
+    const defaultFence = markdownLibrary.renderer.rules.fence.bind(markdownLibrary.renderer.rules);
+    markdownLibrary.renderer.rules.fence = (tokens, idx, options, env, slf) => {
+        const token = tokens[idx];
+        if (token.info.trim() === 'mermaid') {
+            return `<pre class="mermaid">${markdownLibrary.utils.escapeHtml(token.content.trim())}</pre>\n`;
+        }
+        return defaultFence(tokens, idx, options, env, slf);
+    };
 
 
     // Set up the Markdown processor
