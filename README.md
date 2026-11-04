@@ -80,7 +80,7 @@ Le site est généré dans le dossier `_site/`.
 - `@11ty/eleventy-plugin-syntaxhighlight` – coloration syntaxique
 - `eleventy-plugin-toc` – table des matières automatique (h2, h3)
 - `markdown-it-anchor` – ancres sur les titres Markdown
-- `markdown-it-mermaid` – diagrammes Mermaid dans Markdown
+- `mermaid` – diagrammes Mermaid (blocs ```mermaid rendus côté navigateur)
 - `pagefind` – recherche full-text côté client
 
 ## Configurations de déploiement

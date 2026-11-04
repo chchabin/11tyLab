@@ -77,7 +77,7 @@ module.exports = function (eleventyConfig) {
     // Add anchor links to headings
     markdownLibrary.use(markdownItAnchor);
     // Mermaid : rendu côté navigateur (mermaid v11 chargé dans base.njk).
-    // markdown-it-mermaid embarque mermaid v7 qui ne connaît pas "flowchart".
+    // (remplace markdown-it-mermaid, qui embarquait mermaid v7 sans "flowchart").
     const defaultFence = markdownLibrary.renderer.rules.fence.bind(markdownLibrary.renderer.rules);
     markdownLibrary.renderer.rules.fence = (tokens, idx, options, env, slf) => {
         const token = tokens[idx];
