@@ -76,7 +76,7 @@ fiches de rapport de visite envoyées par les visiteurs par mail au format pdf.
 L’application devra produire également différents états.
 
 Les cas d’utilisation envisagés sont les suivants :
-{% figure-abs "images/exercices-et-challenges/missions/mission3UseCase.png" "mission3UseCase" "100%" "100%" %}
+{% figure-abs "images/exercices-et-challenges/missions/mission3UseCase.png" "mission3UseCase" "50%" "50%" %}
 
 L’ébauche de l’application met en oeuvre 3 couches :
 ```mermaid
