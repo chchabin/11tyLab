@@ -5,6 +5,8 @@
     {# Split current URL #}
     {% set url = page.url.split('/') %}
     {% set page_slug = url[url.length - 2] %}
+    {# Capture le group du front matter avant qu'il soit masqué par la boucle #}
+    {% set current_group = group %}
     <ul class="bd-links-nav list-unstyled mb-0 pb-3 pb-md-2 pe-lg-2">
         {# Loop through sidebar data from _data/sidebar.yml #}
         {% for group in sidebar %}
@@ -18,7 +20,7 @@
                 {% endif %}
                 
                 {% set group_slug = group.title | slugify %}
-                {% set is_active_group = group == group_slug %}
+                {% set is_active_group = current_group == group_slug %}
                 
                 {% if group.pages %}
                 <li class="bd-links-group py-2">
@@ -34,8 +36,8 @@
                     <ul class="list-unstyled fw-normal pb-2 small">
                         {% for doc in group.pages %}
                             {% set doc_slug = doc.title | slugify %}
-                            {% set is_active = is_active_group and page_slug == doc_slug %}
                             {% set href0 = "docs/" + section + "/" + group_slug + "/" + doc_slug + "/" %}
+                            {% set is_active = page.url == ("/" + href0) %}
                             {% set href = ("/" + href0) | url %}
                             
                             <li>
