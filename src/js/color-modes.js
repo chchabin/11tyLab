@@ -17,12 +17,24 @@
       return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
     }
   
+    const setColorSchemeMeta = function (scheme) {
+      let meta = document.querySelector('meta[name="color-scheme"]')
+      if (!meta) {
+        meta = document.createElement('meta')
+        meta.name = 'color-scheme'
+        document.head.appendChild(meta)
+      }
+      meta.content = scheme
+    }
+
     const setTheme = function (theme) {
       if (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
         document.documentElement.setAttribute('data-bs-theme', 'dark')
       } else {
         document.documentElement.setAttribute('data-bs-theme', theme)
       }
+      // Informe le navigateur (barres de défilement, champs natifs) du thème choisi
+      setColorSchemeMeta(theme === 'auto' ? 'light dark' : theme)
     }
   
     setTheme(getPreferredTheme())

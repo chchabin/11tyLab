@@ -15,3 +15,6 @@ draft : false
 
 ## Sur poste
 [AnythingLLM](https://useanything.com/) 
+
+## Formations gratuites
+[proposition récente](https://www.youtube.com/shorts/ky9KuNVIqqI)

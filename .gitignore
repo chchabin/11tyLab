@@ -32,3 +32,7 @@ Thumbs.db
 # Optional: lock files (si tu ne veux pas les versionner)
 # package-lock.json
 # yarn.lock
+
+# Claude Code (instructions personnelles)
+CLAUDE.md
+CLAUDE.local.md
