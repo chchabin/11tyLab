@@ -5,7 +5,8 @@
   "scripts": {
     "build": "npx @11ty/eleventy",
     "postbuild": "npx pagefind --site _site",
-    "build:prod": "cross-env NODE_ENV=production npx @11ty/eleventy",
+    "build:free": "cross-env SITE_TARGET=free npx @11ty/eleventy",
+    "build:prod":"cross-env NODE_ENV=production npx @11ty/eleventy",
     "start": "npx @11ty/eleventy --serve --incremental",
     "search": "npx pagefind --site _site",
     "watch": "npx @11ty/eleventy --watch"

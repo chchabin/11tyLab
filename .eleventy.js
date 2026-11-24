@@ -3,14 +3,22 @@ if (!process.env.NODE_ENV) {
     process.env.NODE_ENV = 'development';
 }
 
-const SITE_CONFIG = {
-    baseURL: process.env.NODE_ENV === 'production'
-        ? "https://chchabin.github.io/11tyLab/"
-        : "http://localhost:8080/",
-    pathPrefix: process.env.NODE_ENV === 'production' ? "/11tyLab/" : "/"
+// Cibles de publication :
+//   npm start          -> http://localhost:8080/            (développement)
+//   npm run build:free -> http://chchabin.free.fr/          (SITE_TARGET=free)
+//   npm run build:prod -> https://chchabin.github.io/11tyLab/ (NODE_ENV=production)
+const TARGETS = {
+    production: { baseURL: "https://chchabin.github.io/11tyLab/", pathPrefix: "/11tyLab/" },
+    free:       { baseURL: "http://chchabin.free.fr/",            pathPrefix: "/" },
+    development:{ baseURL: "http://localhost:8080/",              pathPrefix: "/" },
 };
-//http://localhost:8080/ + commentaire ligne 10
-//http://chchabin.free.fr/ npx @11ty/eleventy
+const target = process.env.SITE_TARGET
+    || (process.env.NODE_ENV === 'production' ? 'production' : 'development');
+const SITE_CONFIG = {
+    ...(TARGETS[target] || TARGETS.development),
+    // Identifiant unique du build : sert au cache-busting (?v=) et à version.json
+    version: Date.now().toString(36),
+};
 
 const siteConfigs=require('./config/');
 // npm install js-yaml --save-dev
