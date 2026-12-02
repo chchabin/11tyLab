@@ -5,11 +5,12 @@ if (!process.env.NODE_ENV) {
 
 // Cibles de publication :
 //   npm start          -> http://localhost:8080/            (développement)
-//   npm run build:free -> http://chchabin.free.fr/          (SITE_TARGET=free)
+//   npm run build:free -> liens relatifs à la racine (SITE_TARGET=free) : le même build
+//                         fonctionne sur http://chchabin.free.fr/ et https://chchabin.pages-perso.free.fr/
 //   npm run build:prod -> https://chchabin.github.io/11tyLab/ (NODE_ENV=production)
 const TARGETS = {
     production: { baseURL: "https://chchabin.github.io/11tyLab/", pathPrefix: "/11tyLab/" },
-    free:       { baseURL: "http://chchabin.free.fr/",            pathPrefix: "/" },
+    free:       { baseURL: "/",                                   pathPrefix: "/" },
     development:{ baseURL: "http://localhost:8080/",              pathPrefix: "/" },
 };
 const target = process.env.SITE_TARGET

@@ -13,7 +13,10 @@ module.exports = function(url, text, site = {}) {
         resolvedUrl = url;
     } catch (e) {
         // Si l'URL est relative, la combiner avec l'URL de base
-        resolvedUrl = new URL(path.join(baseURL, url)).href;
+        resolvedUrl = baseURL.startsWith('/')
+            // baseURL relatif (cible free) : lien relatif à la racine du site
+            ? path.posix.join(baseURL, url)
+            : new URL(path.join(baseURL, url)).href;
     }
 
     // Générer le HTML
