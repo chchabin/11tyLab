@@ -43,8 +43,7 @@
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/programmation-objet/") %} active{% endif %}"
                            {% if u.startsWith("/docs/programmation-objet/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/programmation-objet/introduction/approche-objet/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Programmation Objet</a>
+                           href="{{ site.baseURL }}docs/programmation-objet/introduction/approche-objet/">Programmation Objet</a>
                     </li>
 
                     <li class="nav-item dropdown">
@@ -56,46 +55,39 @@
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if (u.startsWith("/docs/csharp/") and not u.startsWith("/docs/csharp/winform/")) %} active{% endif %}"
                                    {% if (u.startsWith("/docs/csharp/") and not u.startsWith("/docs/csharp/winform/")) %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/csharp/programmer/les-bases/" onclick="ga('send',
-                                'event', 'Navbar', 'Community links', 'Docs');">Csharp</a>
+                                   href="{{ site.baseURL }}docs/csharp/programmer/les-bases/">Csharp</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/php/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/php/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/php/le-web/fonctionnement/" onclick="ga('send', 'event',
-                                'Navbar', 'Community links', 'Docs');">PHP</a>
+                                   href="{{ site.baseURL }}docs/php/le-web/fonctionnement/">PHP</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/javascript/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/javascript/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/javascript/programmer/introduction/"
-                                   onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Javascript</a>
+                                   href="{{ site.baseURL }}docs/javascript/programmer/introduction/">Javascript</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/csharp/winform/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/csharp/winform/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/csharp/winform/les-bases/"
-                                   onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Winform</a>
+                                   href="{{ site.baseURL }}docs/csharp/winform/les-bases/">Winform</a>
                             </li>
                         </ul>
                     </li>
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/exercices-et-challenges/") %} active{% endif %}"
                            {% if u.startsWith("/docs/exercices-et-challenges/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/exercices-et-challenges/exercices/les-exercices/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Exercices et défis</a>
+                           href="{{ site.baseURL }}docs/exercices-et-challenges/exercices/les-exercices/">Exercices et défis</a>
                     </li>
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/tp-et-missions/") %} active{% endif %}"
                            {% if u.startsWith("/docs/tp-et-missions/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/tp-et-missions/missions/contexte/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Missions</a>
+                           href="{{ site.baseURL }}docs/tp-et-missions/missions/contexte/">Missions</a>
                     </li>
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/apprentissage/") %} active{% endif %}"
                            {% if u.startsWith("/docs/apprentissage/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/apprentissage/cours-et-certifications/cours/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Apprentissage</a>
+                           href="{{ site.baseURL }}docs/apprentissage/cours-et-certifications/cours/">Apprentissage</a>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle{% if u.startsWith("/docs/commencer/") %} active{% endif %}" href="#" role="button" data-bs-toggle="dropdown"
@@ -106,46 +98,45 @@
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/commencer/htmlcss/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/commencer/htmlcss/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/commencer/htmlcss/concevoir-une-page/"
-                                   onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">HTML CSS</a>
+                                   href="{{ site.baseURL }}docs/commencer/htmlcss/concevoir-une-page/">HTML CSS</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/commencer/github/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/commencer/github/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/commencer/github/installation/" onclick="ga('send',
-                                'event', 'Navbar', 'Community links', 'Docs');">github</a>
+                                   href="{{ site.baseURL }}docs/commencer/github/installation/">github</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/commencer/sqlexpress/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/commencer/sqlexpress/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/commencer/sqlexpress/installation/" onclick="ga('send',
-                                'event', 'Navbar', 'Community links', 'Docs');">sqlExpress</a>
+                                   href="{{ site.baseURL }}docs/commencer/sqlexpress/installation/">sqlExpress</a>
                             </li>
                             <li>
                                 <a class="dropdown-item py-2 px-0 px-lg-2{% if u.startsWith("/docs/commencer/intelligence-artificielle/") %} active{% endif %}"
                                    {% if u.startsWith("/docs/commencer/intelligence-artificielle/") %}aria-current="page"{% endif %}
-                                   href="{{ site.baseURL }}docs/commencer/intelligence-artificielle/utiliser-une-ia/" onclick="ga('send',
-                                'event', 'Navbar', 'Community links', 'Docs');">AI</a>
+                                   href="{{ site.baseURL }}docs/commencer/intelligence-artificielle/utiliser-une-ia/">AI</a>
                             </li>
                         </ul>
                     </li>
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/failles/") %} active{% endif %}"
                            {% if u.startsWith("/docs/failles/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/failles/failles-et-architecture-web/introduction/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Sécurité</a>
+                           href="{{ site.baseURL }}docs/failles/failles-et-architecture-web/introduction/">Sécurité</a>
                     </li>
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/docs/quizz/") %} active{% endif %}"
                            {% if u.startsWith("/docs/quizz/") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}docs/quizz/quiz-csharp/liste-csharp/"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Quiz</a>
+                           href="{{ site.baseURL }}docs/quizz/quiz-csharp/liste-csharp/">Quiz</a>
                     </li>
+
+                    <li class="nav-item col-6 col-lg-auto">
+                        <a class="nav-link py-2 px-0 px-lg-2"
+                           href="https://chchabin.github.io/11tyLabSlides/">Slides</a>
+                    </li>
+
                     <li class="nav-item col-6 col-lg-auto">
                         <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/content/quizz/calendrier") %} active{% endif %}"
                            {% if u.startsWith("/content/quizz/calendrier") %}aria-current="page"{% endif %}
-                           href="{{ site.baseURL }}content/quizz/calendrier_2026.html"
-                           onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">Cal. Scol.</a>
+                           href="{{ site.baseURL }}content/quizz/calendrier_2026.html">Cal. Scol.</a>
                     </li>
                 </ul>
 
@@ -155,8 +146,7 @@
                                  <li class="nav-item col-6 col-lg-auto">
                                     <a class="nav-link py-2 px-0 px-lg-2{% if u.startsWith("/content/examples/recherche/") %} active{% endif %}"
                                                                {% if u.startsWith("/content/examples/recherche/") %}aria-current="page"{% endif %}
-                                                               href="{{ site.baseURL }}content/examples/recherche/"
-                                                               onclick="ga('send', 'event', 'Navbar', 'Community links', 'Docs');">
+                                                               href="{{ site.baseURL }}content/examples/recherche/">
                                         <svg class="bi me-2">
                                             <use xlink:href="#search"></use>
                                         </svg>

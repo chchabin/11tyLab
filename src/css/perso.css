@@ -125,3 +125,45 @@ pre.language-text code {
     border-radius: 0.25rem;
     color: #9461fb;
 }*/
+
+/* Bandeau des blocs de code (langage + bouton copier) : voir js/code-copy.js */
+.code-block {
+    margin: 1rem 0;
+    border: 1px solid #3a3a3a;
+    border-radius: .5rem;
+    overflow: hidden;
+    background: #2d2d2d;
+}
+.code-block-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .4rem .75rem .4rem 1rem;
+    background: #1f1f1f;
+    border-bottom: 1px solid #3a3a3a;
+}
+.code-block-lang {
+    font-family: var(--bs-font-monospace);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: #9a9a9a;
+}
+.code-block-copy {
+    display: flex;
+    margin-left: auto;
+    padding: .35rem;
+    color: #9a9a9a;
+    background: transparent;
+    border: 0;
+    border-radius: .25rem;
+    cursor: pointer;
+}
+.code-block-copy:hover,
+.code-block-copy:focus-visible { color: #fff; background: transparent; outline: none; box-shadow: none; }
+.code-block-copy.copied { color: #4ade80; }
+.code-block > pre[class*="language-"] {
+    margin: 0;
+    border-radius: 0;
+}
