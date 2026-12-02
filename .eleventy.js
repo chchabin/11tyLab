@@ -16,7 +16,7 @@ const target = process.env.SITE_TARGET
     || (process.env.NODE_ENV === 'production' ? 'production' : 'development');
 const SITE_CONFIG = {
     ...(TARGETS[target] || TARGETS.development),
-    // Identifiant unique du build : sert au cache-busting (?v=) et à version.json
+    // Identifiant unique du build : sert au cache busting (?v=) et à version.json
     version: Date.now().toString(36),
 };
 
